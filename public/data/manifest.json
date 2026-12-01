@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-01T10:27:52+00:00",
-  "month": "2026-11",
+  "generatedAt": "2026-12-01T21:01:37+00:00",
+  "month": "2026-12",
   "source": "Lichess/chess-position-evaluations via DuckDB",
   "positionCount": 5000,
   "phaseCounts": {
@@ -15,10 +15,10 @@
     "endgame": "endgame.json"
   },
   "refresh": {
-    "month": "2026-11",
-    "shardStart": 3,
+    "month": "2026-12",
+    "shardStart": 4,
     "scanLimit": 1000000,
-    "seed": 20266100,
+    "seed": 20266200,
     "total": 5000
   }
 }
